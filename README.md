@@ -194,3 +194,6 @@ Todas las ofertas lo mencionan como requisito, pero es una de las brechas más c
 
 Link del diseño en figma:
 https://www.figma.com/make/bmddDGGFkZJ2BBMMKGTgpT/Professional-Portfolio-Website?t=f41SZYjFYiNwjTAp-1
+
+Link del website del diseño de figma publicado: 
+https://cargo-gap-23740207.figma.site/
